@@ -1,0 +1,11 @@
+{
+  "name": "Memory Master",
+  "short_name": "Memory Master",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09071b",
+  "theme_color": "#100b2e",
+  "description": "Train your memory with fast, fun number challenges.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
